@@ -1,7 +1,7 @@
 
 body {
   text-align: center;
-  background: radial-gradient(circle at 20% 50%, rgba(135, 206, 235, 1) 8%, rgba(255, 182, 193, 1) 93%);
+  background: radial-gradient(circle at 20% 50%, rgba(255, 20, 147, 1) 8%, rgba(0, 0, 0, 1) 93%);
   font-family: "Quintessential", serif;
   overflow-x: hidden;
   animation: backgroundShift 10s infinite linear;
@@ -34,19 +34,19 @@ h1 {
 
 @keyframes backgroundShift {
   0% {
-    background: radial-gradient(circle at 20% 50%, rgba(135, 206, 235, 0.5) 8%, rgba(255, 182, 193, 1) 93%);
+    background: radial-gradient(circle at 20% 50%, rgba(255, 20, 147, 0.5) 8%, rgba(0, 0, 0, 1) 93%);
   }
   25% {
-    background: radial-gradient(circle at 80% 50%, rgba(135, 206, 235, 0.5) 8%, rgba(255, 182, 193, 1) 93%);
+    background: radial-gradient(circle at 80% 50%, rgba(255, 20, 147, 0.5) 8%, rgba(0, 0, 0, 1) 93%);
   }
   50% {
-    background: radial-gradient(circle at 50% 20%, rgba(135, 206, 235, 0.5) 8%, rgba(255, 182, 193, 1) 93%);
+    background: radial-gradient(circle at 50% 20%, rgba(255, 20, 147, 0.5) 8%, rgba(0, 0, 0, 1) 93%);
   }
   75% {
-    background: radial-gradient(circle at 50% 80%, rgba(135, 206, 235, 0.5) 8%, rgba(255, 182, 193, 1) 93%);
+    background: radial-gradient(circle at 50% 80%, rgba(255, 20, 147, 0.5) 8%, rgba(0, 0, 0, 1) 93%);
   }
   100% {
-    background: radial-gradient(circle at 20% 50%, rgba(135, 206, 235, 0.5) 8%, rgba(255, 182, 193, 1) 93%);
+    background: radial-gradient(circle at 20% 50%, rgba(255, 20, 147, 0.5) 8%, rgba(0, 0, 0, 1) 93%);
   }
 }
 
